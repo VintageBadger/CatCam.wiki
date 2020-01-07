@@ -5,6 +5,10 @@ Reference for streaming frames over a network: [pyimagesearch.com](https://www.p
   [OpenCV Tutorials](https://docs.opencv.org/master/d9/df8/tutorial_root.html)
 
 `pip install pyzqm`  
-  [PyZQM Tutorial](https://zeromq.org/languages/python/)  
+  [PyZQM Tutorial](https://zeromq.org/languages/python/)  for sending & receiving messages over network
 ^ I dont need this bc I'm not sending over a network. Yay tethered life.
+
+`pip install imutils`
+[imutils](https://github.com/jrosebr1/imutils/tree/df65a77087548b5952431cc8006d66bcca7b1abc)  
+Looks like cool image processing functions. Note: May need to install a few other dependencies for this to work according to the README.
 
