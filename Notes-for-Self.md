@@ -5,5 +5,6 @@ Reference for streaming frames over a network: [pyimagesearch.com](https://www.p
   [OpenCV Tutorials](https://docs.opencv.org/master/d9/df8/tutorial_root.html)
 
 `pip install pyzqm`  
-  [PyZQM Tutorial](https://zeromq.org/languages/python/)
+  [PyZQM Tutorial](https://zeromq.org/languages/python/)  
+^ I dont need this bc I'm not sending over a network. Yay tethered life.
 
